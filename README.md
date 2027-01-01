@@ -15,6 +15,21 @@ VoxScribe Pro is an independent Android application designed for private, on-dev
 
 Convert spoken words into text without cloud processing, online accounts, API keys or an active internet connection during transcription.
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/01-transcription.png" width="30%" alt="Offline AI Transcription">
+  <img src="screenshots/03-models.png" width="30%" alt="AI Language Models">
+  <img src="screenshots/04-themes.png" width="30%" alt="Custom Themes">
+</p>
+
+<p align="center">
+  <img src="screenshots/02-history.png" width="30%" alt="Transcript History">
+  <img src="screenshots/05-about.png" width="30%" alt="Privacy and About">
+</p>
+
+---
+
 ## ✨ Key Features
 
 - Offline AI speech recognition
